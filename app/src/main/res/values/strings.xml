@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">Ghost Mode</string>
-    <string name="tile_label" translatable="false">Ghost Mode</string>
+    <string name="app_name" translatable="false">خَفِيّ</string>
+    <string name="tile_label" translatable="false">خَفِيّ</string>
 
     <!-- Navigation -->
     <string name="nav_home">Home</string>
